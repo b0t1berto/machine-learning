@@ -87,3 +87,5 @@ plt.xlabel("1 - especificidade")
 plt.ylabel("Recall")
 
 plt.legend([f"Árvore: {auc:.2f}", f"Naive: {auc_naive:.2f}", f"Reg: {auc_reg:.2f}"])
+
+pd.Series({"model": reg, "features": features}).to_pickle("model_feliz.pkl")
